@@ -1,2 +1,2 @@
 **Project name**
-*Cycle shop*
+*BICYCLE-HUB*
